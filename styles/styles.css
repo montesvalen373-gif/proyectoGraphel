@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color:  #e6e6e8 ;
+    color: #333333;
+    line-height: 1.4;
+}
+/* Forzar a la etiqueta personalizada <container> a actuar como bloque */
+.container {
+    display: block;
+    width: 100%;
+}
+header {
+    background-color: #25282d;
+    color: #ffffff;
+    padding: 20px 5%;
+    border-bottom: 4px solid #0088cc;
+}
+/* Distribuye el título y la lista de navegación en los extremos */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu h2 {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+/* Lista de navegación horizontal */
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.menu ul a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+}
+.menu ul a:hover {
+    color: #0088cc;
+}
+.texto_con_fondo {
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+/* Control de la imagen y oscurecimiento para legibilidad del texto */
+.texto_con_fondo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(45%);
+}
+/* Capa de texto encima de la imagen */
+.texto_con_fondo h1, 
+.texto_con_fondo p {
+    position: absolute;
+    z-index: 2;
+    padding: 0 15%;
+}
+.texto_con_fondo h1 {
+    font-size: 45px;
+    font-weight: bold;
+    top: 32%;
+}
+.texto_con_fondo p {
+    font-size: 16px;
+    top: 55%;
+    max-width: 950px;
+    line-height: 1.6;
+}
+/* Interlineado invisible para separar elementos según el HTML */
+.texto_con_fondo br {
+    display: none;
+}
+.suscribete {
+    background-color: #25282d;
+    color: #ffffff;
+    padding: 30px 5%;
+}
+/* Distribución horizontal de título y formulario */
+.suscribete ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.suscribete h3 {
+    font-size: 22px;
+    font-weight: bold;
+}
+.formulario {
+    display: flex;
+}
+/* Cuadro de texto del Email */
+.formulario input[type="email"] {
+    padding: 12px 15px;
+    border: none;
+    width: 300px;
+    font-size: 14px;
+    outline: none;
+}
+.formulario input[type="submit"] {
+    background-color: #e64a19;
+    color: #9e9ea1;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.formulario input[type="submit"]:hover {
+    background-color: #d83c0e;
+}
+.logos {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 70px 8%;
+    background-color: #ffffff;
+}
+/* Cada una de las 3 columnas toma espacio equitativo */
+.logos .columna {
+    flex: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.logos .columna img {
+    height: 95px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+.logos .columna h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 12px;
+}
+.logos .columna p {
+    font-size: 14px;
+    color: #666666;
+    line-height: 1.6;
+}
+footer {
+    background-color: #0088cc;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+.menu h2::after{
+    content: "Multimedia";
+    color: #2494d1;
+}
+/* nosotros */
+.cuerpo {
+    display: flex;
+    margin: 10px 65px;
+    gap: 35px;
+    font-size: small;
+    justify-content: space-around;
+    text-align: justify;
+
+}
+.grande {
+    width: 75%;
+    gap: 30px;
+}
+.grande img {
+    width: 100%;
+}
+.pequeño {
+    flex: 1;
+    text-align: justify;
+    background-color: #526475;
+    color: #dadcdf;
+    padding: 15px;
+    height: fit-content;
+}
+.p2 {
+    background-color: #526475;
+    padding: 5px;
+    color: #ffffff;
+}
+/*servicios*/
+.bloque{
+    background-color: rgb(213, 213, 221);
+    width: 100%;
+    border: 1px solid #bfbfc0;
+    padding: 35px;
+}
+.boques{
+    gap: 20px;
+    flex: auto;
+}
+/*contactos*/
+.mapa img{
+    width: 350px;
+    height: 300px;
+}
+.caja{
+    flex: 1;
+    padding: 20px;
+
+}
+
+.cajas{
+    display: flex;
+    flex-direction: column;
+    background-color: #e6e6e8 ;
+}
+
+.cajas input[type=text]{
+    width: 659px;
+    height: 35px;
+    background-color: white;
+    border: 1px solid #bfbfc0;
+    justify-content:left;
+    padding: 5px;
+}
+
+.pequeño_0{
+    text-align: justify;
+    background-color: #526475;
+    color: #ffffff;
+    padding: 15px;
+    height: fit-content;
+    width: 350px;
+    height: 200px;
+    flex: 1;
+}
+
+.caja textarea[name=mensaje]{
+    width: 659px;
+    height: 150px;
+    background-color: white;
+    border: 1px solid #bfbfc0;
+    justify-content:baseline;
+    flex: 1;
+    padding: 5px;
+}
+
+.caja input[type=submit]{
+    background-color: #e64a19;
+    text-align: center;
+    color:#ffffff;
+    width: 659px;
+    height: 35px;
+    border: 1px solid #bfbfc0;
+}

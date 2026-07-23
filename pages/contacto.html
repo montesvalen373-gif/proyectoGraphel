@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../styles/styles.css">
-    <title>contacto</title>
+    <title>CONTACTOS</title>
 </head>
 <body>
+    <container>
     <header>
     <nav class="menu">
-        <h2>Diseño Multimedia</h2>
+        <h2>Diseño </h2>
         <ul>
             <a href="../index.html">INICIO</a>
             <a href="../pages/nosotros.html">NOSOTROS</a>
@@ -17,63 +18,64 @@
             <a href="../pages/contacto.html">CONTACTO</a>
         </ul>
     </nav>
-    <hr class="linea">
     </header>
     <main>
         <div class="suscribete">
             <ul>
                 <h3>Suscribete a nuestro boletín</h3>
                 <form class="formulario">
-                    <label for="email">Correo electronico:</label>
                     <input type="email" placeholder="ingrese el email..." required><br>
                     <input type="submit" value="Suscribete">
                 </form>
             </ul>
         </div>
-        <div>
-            <div>
-                <h4>Contacto</h4>
-                <div>
+        <div class="cuerpo">
+            <div class="cajas">
+                <h3>Contacto</h3>
+                <div class="caja">
                     <form action="NOMBRE">
-                        <label for="Nombre">Nombre</label>
-                        <input type="Nombre" placeholder="ingrese su nombre"><br>
+                        <label for="Nombre"><b>Nombre</b></label>
+                        <input type="text" placeholder=" ingrese su nombre ">
                     </form>
                 </div>
-                <br>
-                <div>
+                <div class="caja">
                     <form class="CORREO">
-                        <label for="email">Correo electronico</label>
-                        <input type="email" placeholder="ingrese su email" required><br>
+                        <label for="email"><b>Correo</b></label>
+                        <input type="text" placeholder=" ingrese su email " required>
                     </form>
                 </div>
-                <br>
-                <div>
+                <div class="caja">
                     <form action="TELEFONO">
-                        <label for="Telefono">Telefono</label>
-                        <input type="Telefono" placeholder="ingrese su telefono" required><br>
+                        <label for="Telefono"><b>Telefono</b></label>
+                        <input type="text" placeholder=" ingrese su telefono " required>
                     </form>
                 </div>
-                <br>
-                <div>
+                <div class="caja">
                     <form action="CELULAR">
-                        <label for="Celular">Celular</label>
-                        <input type="Celular" placeholder="ingrese su celular" required><br>
+                        <label for="Celular"><b>Celular</b></label>
+                        <input type="text" placeholder=" ingrese su celular " required>
                     </form>
                 </div>
-                <br>
-                <div>
+                <div class="caja">
                     <form action="MENSAJE">
-                        <label for="mensaje">Mensaje</label>
-                        <input type="mensaje">
+                        <label for="mensaje"><b>Mensaje</b></label>
+                        <textarea name="mensaje" id=""></textarea>
+                        <br>
+                        <br>
+                        <input type="submit" value=" Enviar">
                     </form>
                 </div>
-                <input type="submit" value="Enviar">
             </div>
-            <div>
-                <h4>que hacemos</h4>
+            <div class="pequeño_img">
+            <div class="pequeño_0">
+                <h2>Que hacemos</h2>
                 <br>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec varius auctor lacus nec feugiat. Phasellus sit amet ex ipsum. Praesent pharetra tincidunt tempor. Etiam velit eros, dapibus eget porta in, lacinia et magna</p>
-                <img src="/assets/images/mapaGoogle.png" alt="mapa">
+            </div>
+            <br>
+            <div class="mapa">
+                <img src="../assets/images/mapaGoogle.png" alt="mapa">
+            </div>
             </div>
         </div>
     </main>
@@ -82,5 +84,6 @@
             <p> Graphel Desarrollo Web, copyright &copy;2017</p>
         </footer>
     </div>
+    </container>
 </body>
-</html>
+</html> 
